@@ -35,20 +35,6 @@
   从重复反馈中提出 AGENTS / skill / 模板改进建议。
 ```
 
-## 不包含内容
-
-这些不应该进入公开 harness 仓库：
-
-```text
-.codex/long-task/
-.codex/feedback/
-真实 gate report
-真实 verifier output
-私有项目 handoff / progress
-项目密钥、服务器路径、账号、客户信息
-高度绑定某个业务的私有 skill
-```
-
 ## 如何移植到一个项目
 
 1. 把 `.codex/` 复制到目标项目。
@@ -108,4 +94,3 @@
 - 不提交真实任务记录、真实 verifier 输出或真实反馈。
 - 不提交服务器、账号、客户、密钥和私有路径。
 - 需要业务知识时，由目标项目自己的 `AGENTS.md`、PRD、架构文档和 handoff/progress 提供。
-
