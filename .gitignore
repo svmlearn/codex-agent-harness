@@ -1,0 +1,28 @@
+# Runtime state
+.codex/long-task/
+.codex/branch-events/
+.codex/feedback/
+
+# Local/private project skills
+.codex/skills/*-private/
+
+# Local files
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+tmp/
+temp/
+.cache/
+
+# Keep documentation directory skeletons, but do not commit private project docs.
+docs/handoff/*
+docs/progress/*
+docs/探索/*
+docs/产品文档/*
+docs/架构规范/*
+docs/协作/*
+docs/其他/*
+docs/designs/*
+docs/test/*
